@@ -1,0 +1,10 @@
+[project]
+name = "sanctions-screener"
+version = "1.0.0"
+description = "Fuzzy name screening against the public OFAC SDN list, with evaluation and a disposition workflow"
+requires-python = ">=3.10"
+dependencies = ["rapidfuzz>=3.0", "openpyxl>=3.1", "numpy>=1.24"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,501 @@
+test_id,query_name,query_type,label,expected_uid,source_name,perturbation
+T0001,"MHORENO PEREZ, Maikel Jose",individual,match,OFAC-22183,"MORENO PEREZ, Maikel Jose",typo_1
+T0002,"ALSHEWSKIH, Andrey Gennadyevich",individual,match,OFAC-35541,"ALSHEVSKIH, Andrey Gennadyevich",typo_1
+T0003,"VIVAS LANDINO, Miguel Aclides",individual,match,OFAC-17812,"VIVAS LANDINO, Miguel Alcides",typo_1
+T0004,"RGIZ ZAVALA, Aleyda",individual,match,OFAC-10629,"RUIZ ZAVALA, Aleyda",typo_1
+T0005,SAMED PETROL VE ENERJI DIS TICARET LIMIRED SIRKETI,entity,match,OFAC-36010,SAMED PETROL VE ENERJI DIS TICARET LIMITED SIRKETI,typo_1
+T0006,"SOTOMAYOR GARCIA, Romarico iVdal",individual,match,OFAC-32951,"SOTOMAYOR GARCIA, Romarico Vidal",typo_1
+T0007,"NAPSO, Yuri AisoviZch",individual,match,OFAC-35449,"NAPSO, Yuri Aisovich",typo_1
+T0008,"AL-FAWAZ, Khalid Abd al-Rahman Hmd",individual,match,OFAC-7209,"AL-FAWAZ, Khalid Abd al-Rahman Hamd",typo_1
+T0009,LIMITED LIABEILITY COMPANY KSP TREID,entity,match,OFAC-51250,LIMITED LIABILITY COMPANY KSP TREID,typo_1
+T0010,"ARESHEV, AndrCy Grigoryevich",individual,match,OFAC-35135,"ARESHEV, Andrey Grigoryevich",typo_1
+T0011,OBSHESTLVO S OGRANICHENNOY OTVETSTVENNOSTYU NOVA PROEKT,entity,match,OFAC-49153,OBSHESTVO S OGRANICHENNOY OTVETSTVENNOSTYU NOVA PROEKT,typo_1
+T0012,LA UNEVA FAMILIA MICHOACANA,entity,match,OFAC-39376,LA NUEVA FAMILIA MICHOACANA,typo_1
+T0013,"GRANOVSKY, AlekRey Ivanovich",individual,match,OFAC-23585,"GRANOVSKY, Aleksey Ivanovich",typo_1
+T0014,LIMITED LIABILITY COMPANY TANSLINEINVEST,entity,match,OFAC-42204,LIMITED LIABILITY COMPANY TRANSLINEINVEST,typo_1
+T0015,BADAR IMAM PETROCHEMICAL COMPANY,entity,match,OFAC-15950,BANDAR IMAM PETROCHEMICAL COMPANY,typo_1
+T0016,USM ITY LIMITED LIABILITY COMPANY,entity,match,OFAC-41922,USM CITY LIMITED LIABILITY COMPANY,typo_1
+T0017,AGROINDUSTRIAOS CIMA S.A.S.,entity,match,OFAC-20207,AGROINDUSTRIAS CIMA S.A.S.,typo_1
+T0018,AL-QURELSHI EXECUTIVES,entity,match,OFAC-48186,AL-QURESHI EXECUTIVES,typo_1
+T0019,KOURF OWOO,entity,match,OFAC-34671,KOURF OOO,typo_1
+T0020,GHADIR INVESTMENT COMPNY,entity,match,OFAC-16034,GHADIR INVESTMENT COMPANY,typo_1
+T0021,JOINT STOCK CMOPANY NTV BROADCASTING COMPANY,entity,match,OFAC-37185,JOINT STOCK COMPANY NTV BROADCASTING COMPANY,typo_1
+T0022,DAYTEK CHONGQING INTRNATIONAL TRADE CO,entity,match,OFAC-49134,DAYTEK CHONGQING INTERNATIONAL TRADE CO,typo_1
+T0023,KUZEY LOGSTICS TASIMACILIK ITHALAT IHRACAT VE DIS TICARET LIMITED SIRKETI,entity,match,OFAC-45741,KUZEY LOGISTICS TASIMACILIK ITHALAT IHRACAT VE DIS TICARET LIMITED SIRKETI,typo_1
+T0024,"MULTISERVICOIS AGSA, S.A. DE C.V.",entity,match,OFAC-10645,"MULTISERVICIOS AGSA, S.A. DE C.V.",typo_1
+T0025,PONUS NAVIGATION CORP.,entity,match,OFAC-39700,PONTUS NAVIGATION CORP.,typo_1
+T0026,DEMIRCI BILISIM ITCARET SANAYI LIMITED SIRKETI,entity,match,OFAC-44867,DEMIRCI BILISIM TICARET SANAYI LIMITED SIRKETI,typo_1
+T0027,NAUCHNO PROIZVODSTVENNOE OBYEDINNIE GRAN,entity,match,OFAC-49944,NAUCHNO PROIZVODSTVENNOE OBYEDINENIE GRAN,typo_1
+T0028,"SERVICIOS DMINISTRATIVOS FORDTWOO, S.A. DE C.V.",entity,match,OFAC-39477,"SERVICIOS ADMINISTRATIVOS FORDTWOO, S.A. DE C.V.",typo_1
+T0029,INTERNATIONAL CENTER FOR QUANTUM OPTICS AND QUANTUM TECHNOLOGIES LIMITED LIABILITY COPMANY,entity,match,OFAC-39188,INTERNATIONAL CENTER FOR QUANTUM OPTICS AND QUANTUM TECHNOLOGIES LIMITED LIABILITY COMPANY,typo_1
+T0030,OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU PECHENSKOE STROITELNOE OBEDINENIE,entity,match,OFAC-50159,OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU PECHENGSKOE STROITELNOE OBEDINENIE,typo_1
+T0031,"HEANG, Su Man",individual,match,OFAC-18552,"HWANG, Su Man",typo_1
+T0032,"MEHDI, Ali Ghadere",individual,match,OFAC-27188,"MEHDI, Ali Ghadeer",typo_1
+T0033,"ANDRADE PARRA, Aflredo",individual,match,OFAC-15490,"ANDRADE PARRA, Alfredo",typo_1
+T0034,"JANG, Kuk ChRol",individual,match,OFAC-55183,"JANG, Kuk Chol",typo_1
+T0035,NATIYONAL LIBERATION ARMY,entity,match,OFAC-7755,NATIONAL LIBERATION ARMY,typo_1
+T0036,LANSERCHIPS FZCO,entity,match,OFAC-46724,LASERCHIPS FZCO,typo_1
+T0037,GENERAL DIRECTORATE OF MILITARY COYNTERINTELLIGENCE,entity,match,OFAC-27008,GENERAL DIRECTORATE OF MILITARY COUNTERINTELLIGENCE,typo_1
+T0038,"THITSAR, My",individual,match,OFAC-39219,"THITSAR, Myo",typo_1
+T0039,SEA LUEAD SHIPPING PTE. LTD.,entity,match,OFAC-58103,SEA LEAD SHIPPING PTE. LTD.,typo_1
+T0040,SHAHID CHAMRA GROUP,entity,match,OFAC-26571,SHAHID CHAMRAN GROUP,typo_1
+T0041,EMICIONES CPUBANAS,entity,match,OFAC-701,EDICIONES CUBANAS,typo_2
+T0042,OZEAN IYMOBILIEN MINAGEMENT GMBH & CO. KG,entity,match,OFAC-44201,OZEAN IMMOBILIEN MANAGEMENT GMBH & CO. KG,typo_2
+T0043,"ADISS, Ahmad",individual,match,OFAC-56714,"ADRISS, Ahmad",typo_2
+T0044,"SEGUAJ, Elias",individual,match,OFAC-28027,"SEGUJJA, Elias",typo_2
+T0045,"AJROUCH, OAli IsmaHl",individual,match,OFAC-44524,"AJROUCH, Ali Ismail",typo_2
+T0046,"GASAANOV, Dzhamaladin abiyevich",individual,match,OFAC-35590,"GASANOV, Dzhamaladin Nabiyevich",typo_2
+T0047,"SXISTUNOV, Arkady NikolaHevich",individual,match,OFAC-35442,"SVISTUNOV, Arkady Nikolayevich",typo_2
+T0048,"PCAK, To-Chu",individual,match,OFAC-15769,"PAK, To-Chun",typo_2
+T0049,ARON OOO,entity,match,OFAC-40865,ARGON OOO,typo_2
+T0050,PRINEC HOLDING LPC.,entity,match,OFAC-55612,PRINCE HOLDING PLC.,typo_2
+T0051,"REYEW RAMIREZ, LeNonardo Ovidio",individual,match,OFAC-31531,"REYES RAMIREZ, Leonardo Ovidio",typo_2
+T0052,ATHRNE COMPANY LIWITED,entity,match,OFAC-50736,ATHREE COMPANY LIMITED,typo_2
+T0053,MORDOVI RADIO ELECTRONIC COMHANY,entity,match,OFAC-46696,MORDOVIA RADIO ELECTRONIC COMPANY,typo_2
+T0054,LAKE VIEW SIHP OMANAGEMENT PRIVATE LIMITED,entity,match,OFAC-53147,LAKE VIEW SHIP MANAGEMENT PRIVATE LIMITED,typo_2
+T0055,AGROGATE HOLDIBP,entity,match,OFAC-37487,AGROGATE HOLDING,typo_2
+T0056,"AMMSH, Hdua Salih Mahdi",individual,match,OFAC-7881,"AMMASH, Huda Salih Mahdi",typo_2
+T0057,AL SHARAFI OIL CFMPNIES SERVICES,entity,match,OFAC-56698,AL SHARAFI OIL COMPANIES SERVICES,typo_2
+T0058,BNOA FIDE CNOSULTORES FS S.A.S.,entity,match,OFAC-49064,BONA FIDE CONSULTORES FS S.A.S.,typo_2
+T0059,GLOTRASURE COMAPNY LIMITED,entity,match,OFAC-41157,GLOTREASURE COMPANY LIMITED,typo_2
+T0060,"SHENZHEN YASON GTNERAL MACHINERY CO., LTD. NYNCHANG BRANCH",entity,match,OFAC-42776,"SHENZHEN YASON GENERAL MACHINERY CO., LTD. NANCHANG BRANCH",typo_2
+T0061,HONGTONG HIMARK ELECTRON MODEL LIMIED,entity,match,OFAC-44784,HONGKONG HIMARK ELECTRON MODEL LIMITED,typo_2
+T0062,"ACHWKZAI, Abdul SamaG",individual,match,OFAC-13099,"ACHEKZAI, Abdul Samad",typo_2
+T0063,ORGANIZATIA DE CREUITARE NEBATCARA LIDER LEASING SRL,entity,match,OFAC-36257,ORGANIZATIA DE CREDITARE NEBANCARA LIDER LEASING SRL,typo_2
+T0064,"DONKHO, DeIjan",individual,match,OFAC-17097,"DONKO, Dejan",typo_2
+T0065,SHAAHISA SHOOES CC,entity,match,OFAC-39542,SHAAHISTA SHOES CC,typo_2
+T0066,LIMITPD SIABILITY COMPANY BALTINFOKOM,entity,match,OFAC-44964,LIMITED LIABILITY COMPANY BALTINFOKOM,typo_2
+T0067,"CLANCY, BernarI PatrEick",individual,match,OFAC-35006,"CLANCY, Bernard Patrick",typo_2
+T0068,JOINT STOCK COMPANY REEARCH AND PRTODUCTION ENTERPRISE IZMERITEL,entity,match,OFAC-48530,JOINT STOCK COMPANY RESEARCH AND PRODUCTION ENTERPRISE IZMERITEL,typo_2
+T0069,"AVMSRAD MARITIME CO., LIMITED",entity,match,OFAC-59355,"AMSTRAD MARITIME CO., LIMITED",typo_2
+T0070,"SAZAYOV, Aleksey Valeevich",individual,match,OFAC-39365,"SAZANOV, Aleksey Valerevich",typo_2
+T0071,Igor Georgiyevich Artamonov,individual,match,OFAC-40267,"ARTAMONOV, Igor Georgiyevich",word_order
+T0072,STOCK COMPANY VOTKINSKIY ZAVOD JOINT,entity,match,OFAC-41002,JOINT STOCK COMPANY VOTKINSKIY ZAVOD,word_order
+T0073,Khaled Yahya Rageh Alodhari,individual,match,OFAC-46858,"ALODHARI, Khaled Yahya Rageh",word_order
+T0074,NOVAS TECNOLOGIAS S.A. GENI,entity,match,OFAC-33942,GENI NOVAS TECNOLOGIAS S.A.,word_order
+T0075,Abdikarim Hussein Gagaale,individual,match,OFAC-39299,"GAGAALE, Abdikarim Hussein",word_order
+T0076,PRIVATE TRANSPORTATION S.A. DE C.V. OPTIC,entity,match,OFAC-57970,OPTIC PRIVATE TRANSPORTATION S.A. DE C.V.,word_order
+T0077,SHIPPING INC BENOIL,entity,match,OFAC-56854,BENOIL SHIPPING INC,word_order
+T0078,STOCK COMPANY CORPORATION MOSCOW INSTITUTE OF HEAT TECHNOLOGY JOINT,entity,match,OFAC-37662,JOINT STOCK COMPANY CORPORATION MOSCOW INSTITUTE OF HEAT TECHNOLOGY,word_order
+T0079,Milad Jafari,individual,match,OFAC-12555,"JAFARI, Milad",word_order
+T0080,Aseel Muthana,individual,match,OFAC-18651,"MUTHANA, Aseel",word_order
+T0081,GAMMA SHIPPING PTE LTD LNG,entity,match,OFAC-51284,LNG GAMMA SHIPPING PTE LTD,word_order
+T0082,TADBIR TINA COMPANY MARUN,entity,match,OFAC-40763,MARUN TADBIR TINA COMPANY,word_order
+T0083,Juan Reyes Mejia Gonzalez,individual,match,OFAC-11918,"MEJIA GONZALEZ, Juan Reyes",word_order
+T0084,Tariq Anwar al-Sayyid Ahmad,individual,match,OFAC-6908,"AHMAD, Tariq Anwar al-Sayyid",word_order
+T0085,THREE ENERGY FZE A,entity,match,OFAC-46357,A THREE ENERGY FZE,word_order
+T0086,Sergei Fursenko,individual,match,OFAC-24343,"FURSENKO, Sergei",word_order
+T0087,RESEARCH CENTER INSTITUTE OF APPLIED PHYSICS OF THE RUSSIAN ACADEMY OF SCIENCES FEDERAL,entity,match,OFAC-39144,FEDERAL RESEARCH CENTER INSTITUTE OF APPLIED PHYSICS OF THE RUSSIAN ACADEMY OF SCIENCES,word_order
+T0088,P AND I CLUB KISH,entity,match,OFAC-27285,KISH P AND I CLUB,word_order
+T0089,Mohammad Abedininajafabadi,individual,match,OFAC-52353,"ABEDININAJAFABADI, Mohammad",word_order
+T0090,TANKER GROUP LLC ARGO,entity,match,OFAC-51503,ARGO TANKER GROUP LLC,word_order
+T0091,Gafur Elshani,individual,match,OFAC-7678,"ELSHANI, Gafur",word_order
+T0092,Calixto Antonio Ortega Rios,individual,match,OFAC-22256,"ORTEGA RIOS, Calixto Antonio",word_order
+T0093,Yahya Haqqani,individual,match,OFAC-16518,"HAQQANI, Yahya",word_order
+T0094,LA VITALICIA C.A. SEGUROS,entity,match,OFAC-26219,SEGUROS LA VITALICIA C.A.,word_order
+T0095,Chin Sung Chang,individual,match,OFAC-11278,"CHANG, Chin Sung",word_order
+T0096,OBSHCHESTVO BOLKHOVSKII ZAVOD POLUPROVODNIKOVYKH PRIBOROV AKTSIONERNOE,entity,match,OFAC-48518,AKTSIONERNOE OBSHCHESTVO BOLKHOVSKII ZAVOD POLUPROVODNIKOVYKH PRIBOROV,word_order
+T0097,Alexey Valerevich Minin,individual,match,OFAC-26179,"MININ, Alexey Valerevich",word_order
+T0098,WATERS MARITIME CORPORATION OCEAN,entity,match,OFAC-51680,OCEAN WATERS MARITIME CORPORATION,word_order
+T0099,Yung Yuan Tsang,individual,match,OFAC-23823,"TSANG, Yung Yuan",word_order
+T0100,ENGINEERING INSTITUTE FATER,entity,match,OFAC-11792,FATER ENGINEERING INSTITUTE,word_order
+T0101,METAL & MINERAL TRADE S.A.R.L. GMBH,entity,match,OFAC-11610,METAL & MINERAL TRADE S.A.R.L.,suffix_variant
+T0102,ALFA LIZING LLC,entity,match,OFAC-34702,ALFA-LIZING OOO,suffix_variant
+T0103,BS PROTSESSING CO LTD,entity,match,OFAC-47648,BS PROTSESSING,suffix_variant
+T0104,COMUS INTERNATIONAL,entity,match,OFAC-50418,COMUS INTERNATIONAL FZCO,suffix_variant
+T0105,ETS SIBERIA LLC,entity,match,OFAC-50780,ETS SIBERIA,suffix_variant
+T0106,"INTERNATIONAL REALTY & MAINTENANCE, S.A. DE C.V. INC",entity,match,OFAC-46212,"INTERNATIONAL REALTY & MAINTENANCE, S.A. DE C.V.",suffix_variant
+T0107,AVTONOMNOE UCHREZHDENIE TEKHNOPARK MORDOVIYA LLC,entity,match,OFAC-49254,AVTONOMNOE UCHREZHDENIE TEKHNOPARK MORDOVIYA,suffix_variant
+T0108,GOLDEN ASCEND HK LTD,entity,match,OFAC-55471,GOLDEN ASCEND HK LIMITED,suffix_variant
+T0109,"SUEX OTC, S.R.O. INC",entity,match,OFAC-33151,"SUEX OTC, S.R.O.",suffix_variant
+T0110,JOINT STOCK CO PLANT N9,entity,match,OFAC-47478,JOINT STOCK COMPANY PLANT N9,suffix_variant
+T0111,LIMITED LIABILITY CO SIAISI,entity,match,OFAC-43998,LIMITED LIABILITY COMPANY SIAISI,suffix_variant
+T0112,EUROBET PARTNERS,entity,match,OFAC-32015,EUROBET PARTNERS OOD,suffix_variant
+T0113,OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU RASPADSKAYA UGOLNAYA KOMPANIYA GMBH,entity,match,OFAC-50124,OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU RASPADSKAYA UGOLNAYA KOMPANIYA,suffix_variant
+T0114,JOINT STOCK CO RESEARCH INSTITUTE OF GRAPHITE BASED MATERIALS NIIGRAFIT,entity,match,OFAC-40869,JOINT STOCK COMPANY RESEARCH INSTITUTE OF GRAPHITE-BASED MATERIALS NIIGRAFIT,suffix_variant
+T0115,TRANS MULTI MECHANICS CO LIMITED,entity,match,OFAC-15922,TRANS MULTI MECHANICS CO. LTD.,suffix_variant
+T0116,LIMITED LIABILITY CO IT1 NOVATIONS,entity,match,OFAC-47542,LIMITED LIABILITY COMPANY IT1 NOVATIONS,suffix_variant
+T0117,MADAD PALESTINE CHARITABLE SOCIETY INC,entity,match,OFAC-58196,MADAD PALESTINE CHARITABLE SOCIETY,suffix_variant
+T0118,LIMITED LIABILITY COMPANY A INVEST,entity,match,OFAC-46053,LLC A INVEST,suffix_variant
+T0119,SHAHID VARAMINI INDUSTRIES GMBH,entity,match,OFAC-22786,SHAHID VARAMINI INDUSTRIES,suffix_variant
+T0120,SYRIAN COMPANY FOR METALS AND INVESTMENTS LIMITED LIABILITY COMPANY,entity,match,OFAC-29863,SYRIAN COMPANY FOR METALS AND INVESTMENTS LLC,suffix_variant
+T0121,NDA NORD DEUTSCHE INDUSTRIEANLAGENBAU,entity,match,OFAC-39537,NDA NORD-DEUTSCHE INDUSTRIEANLAGENBAU GMBH,suffix_variant
+T0122,EDITORA TRANSPARENCIA S.A. LLC,entity,match,OFAC-11409,EDITORA TRANSPARENCIA S.A.,suffix_variant
+T0123,KRASNOYARSKKRAIUGOL,entity,match,OFAC-52016,KRASNOYARSKKRAIUGOL AO,suffix_variant
+T0124,OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU VALIDATA GMBH,entity,match,OFAC-47249,OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU VALIDATA,suffix_variant
+T0125,SUPRIM EF IKS OSOO CO LTD,entity,match,OFAC-52093,SUPRIM EF IKS OSOO,suffix_variant
+T0126,DONGGUAN YUZE MACHINING TOOLS COMPANY LTD,entity,match,OFAC-49371,DONGGUAN YUZE MACHINING TOOLS COMPANY LIMITED,suffix_variant
+T0127,FEDERAL STATE AUTONOMOUS INSTITUTION MILITARY INNOVATIVE TECHNOPOLIS ERA GMBH,entity,match,OFAC-31452,FEDERAL STATE AUTONOMOUS INSTITUTION MILITARY INNOVATIVE TECHNOPOLIS ERA,suffix_variant
+T0128,INTERNATIONAL COBALT CO INCORPORATED,entity,match,OFAC-3750,INTERNATIONAL COBALT CO. INC.,suffix_variant
+T0129,SALINA SHIP MANAGEMENT PVT LIMITED,entity,match,OFAC-51823,SALINA SHIP MANAGEMENT PVT LTD,suffix_variant
+T0130,PETRO GREEN GMBH,entity,match,OFAC-15966,PETRO GREEN,suffix_variant
+T0131,Va Bo Kampani Eood,entity,match,OFAC-32120,VA BO KAMPANI EOOD,alias_exact
+T0132,Wakfia Raaia Alasra Alfalestinia Wallbanania,entity,match,OFAC-15492,WAKFIA RAAIA ALASRA ALFALESTINIA WALLBANANIA,alias_exact
+T0133,"Amin, Shahzad",individual,match,OFAC-30525,"AMIN, Shahzad",alias_exact
+T0134,Limited Liability Company Interregionconstruction,entity,match,OFAC-50377,LIMITED LIABILITY COMPANY INTERREGIONCONSTRUCTION,alias_exact
+T0135,Okrestina Street Detention Facility,entity,match,OFAC-31677,OKRESTINA STREET DETENTION FACILITY,alias_exact
+T0136,"Zhao, Dong Dong",individual,match,OFAC-41384,"ZHAO, Dong Dong",alias_exact
+T0137,"Agat-Elektromekhanicheski Zavod, Oao",entity,match,OFAC-33411,"AGAT-ELEKTROMEKHANICHESKI ZAVOD, OAO",alias_exact
+T0138,Maxtech Solutions,entity,match,OFAC-40912,MAXTECH SOLUTIONS,alias_exact
+T0139,Bonyad Mostazafan Enghelab Eslami,entity,match,OFAC-30346,BONYAD MOSTAZAFAN ENGHELAB ESLAMI,alias_exact
+T0140,Navis By La Cruz,entity,match,OFAC-56815,NAVIS BY LA CRUZ,alias_exact
+T0141,"Kalim, Mohammed Musa",individual,match,OFAC-15582,"KALIM, Mohammed Musa",alias_exact
+T0142,Zaliv Shipyard Llc,entity,match,OFAC-20199,ZALIV SHIPYARD LLC,alias_exact
+T0143,Ei Si Dzhi Fainens Limited Predstavitelstvo,entity,match,OFAC-43093,EI SI DZHI FAINENS LIMITED PREDSTAVITELSTVO,alias_exact
+T0144,"Guriev, Andrey Grigoryevich",individual,match,OFAC-38216,"GURIEV, Andrey Grigoryevich",alias_exact
+T0145,"Hussain, Sakinah",individual,match,OFAC-18630,"HUSSAIN, Sakinah",alias_exact
+T0146,"Hyo'N, Se-Il",individual,match,OFAC-58885,"HYO'N, Se-il",alias_exact
+T0147,Minsk Special Purpose Mobile Unit,entity,match,OFAC-30547,MINSK SPECIAL PURPOSE MOBILE UNIT,alias_exact
+T0148,Rsk Labs Ooo,entity,match,OFAC-41082,RSK LABS OOO,alias_exact
+T0149,Al-Baraa Bin Malik Battalion,entity,match,OFAC-55423,AL-BARAA BIN MALIK BATTALION,alias_exact
+T0150,"Salim, Ahmad Fuad",individual,match,OFAC-2676,"SALIM, Ahmad Fuad",alias_exact
+T0151,Al-Amer Real Estate Development And Investment Llc,entity,match,OFAC-30667,AL-AMER REAL ESTATE DEVELOPMENT AND INVESTMENT LLC,alias_exact
+T0152,"Saqir, Fadi",individual,match,OFAC-29407,"SAQIR, Fadi",alias_exact
+T0153,"Farasatpur, Morteza",individual,match,OFAC-22266,"FARASATPUR, Morteza",alias_exact
+T0154,Rg General Trading Fze,entity,match,OFAC-44213,RG GENERAL TRADING FZE,alias_exact
+T0155,"Alexeev, Vladimir",individual,match,OFAC-32851,"ALEXEEV, Vladimir",alias_exact
+T0156,QEMAT AL NAJAH GENREAL TRADING LTD,entity,match,OFAC-47452,QEMAT AL NAJAH GENERAL TRADING LTD,alias_typo
+T0157,"KONKORD MENEDZHMEN I KONSALTING, OOO",entity,match,OFAC-22526,"KONKORD MENEDZHMENT I KONSALTING, OOO",alias_typo
+T0158,"'AQIL, Abd al-QaKr",individual,match,OFAC-18348,"'AQIL, Abd al-Qadr",alias_typo
+T0159,JOINT STOCK COMPANY DEVICZS SERVICE TRADE,entity,match,OFAC-50915,JOINT STOCK COMPANY DEVICES SERVICE TRADE,alias_typo
+T0160,LIMITED LIABILITY COMPNY GAZPROM BURENIYE,entity,match,OFAC-24185,LIMITED LIABILITY COMPANY GAZPROM BURENIYE,alias_typo
+T0161,"SHIBADAH, Wafiq",individual,match,OFAC-20946,"SHIHADAH, Wafiq",alias_typo
+T0162,"MUHAMMAD, Pshmail",individual,match,OFAC-25062,"MUHAMMAD, Ishmail",alias_typo
+T0163,MOHAMED HASSANE ISMAI,entity,match,OFAC-42279,MOHAMED HASSANE ISMAIL,alias_typo
+T0164,LEBEDEV PHYSICAL INSTITUTE OF THE RUSISAN ACADEMY OF SCIENCES,entity,match,OFAC-39143,LEBEDEV PHYSICAL INSTITUTE OF THE RUSSIAN ACADEMY OF SCIENCES,alias_typo
+T0165,YANJI SILVEZ STAR NETWORK TECHNOLOGY CO. LTD.,entity,match,OFAC-24977,YANJI SILVER STAR NETWORK TECHNOLOGY CO. LTD.,alias_typo
+T0166,"AL-CHAAR, Mohamma Ibrahim",individual,match,OFAC-12740,"AL-CHAAR, Mohammad Ibrahim",alias_typo
+T0167,"NANJING KAIKAI POLYURETHANE C., LTD.",entity,match,OFAC-18661,"NANJING KAIKAI POLYURETHANE CO., LTD.",alias_typo
+T0168,"MU'JIL, Abd a-Hamid",individual,match,OFAC-9932,"MU'JIL, Abd al-Hamid",alias_typo
+T0169,"MAYALA, Adb",individual,match,OFAC-13471,"MAYALA, Adib",alias_typo
+T0170,"DINI, Feyself YYusuf",individual,match,OFAC-47443,"DINI, Feyself Yusuf",alias_typo
+T0171,IRS LAZER TEKHNOLODHZI,entity,match,OFAC-45591,IRS LAZER TEKHNOLODZHI,alias_typo
+T0172,"IBRAHIM, Jbril",individual,match,OFAC-55422,"IBRAHIM, Jibril",alias_typo
+T0173,DISTRIBUTED LEDGYER SYSTEMS LLC,entity,match,OFAC-48103,DISTRIBUTED LEDGER SYSTEMS LLC,alias_typo
+T0174,NATIONAL DEVELOPMEN AND INVESTMENT GROUP,entity,match,OFAC-25421,NATIONAL DEVELOPMENT AND INVESTMENT GROUP,alias_typo
+T0175,LLC COMMERICAL BANK AGROSOYUZ,entity,match,OFAC-24606,LLC COMMERCIAL BANK AGROSOYUZ,alias_typo
+T0176,"APHICHART, Ceewinprapasi",individual,match,OFAC-11292,"APHICHART, Cheewinprapasi",alias_typo
+T0177,"HAIDAR, RMohamad Ali",individual,match,OFAC-27321,"HAIDAR, Mohamad Ali",alias_typo
+T0178,"BIGARKA IZABAYO, Deogratias",individual,match,OFAC-11391,"BIGARUKA IZABAYO, Deogratias",alias_typo
+T0179,"MUHAMMAD, Rahma Zayb Faqir",individual,match,OFAC-23684,"MUHAMMAD, Rahman Zayb Faqir",alias_typo
+T0180,"BAKI. V. TSENTR, OOO",entity,match,OFAC-22553,"BAIK. V. TSENTR, OOO",alias_typo
+T0181,HEAVI INDUSTRYAL FUELS SAL HIF,entity,match,OFAC-50516,HEAVY INDUSTRIAL FUELS SAL HIF,transliteration
+T0182,JOINT STOKK COMPANI HOLDING COMPANY YAKUTUGOL,entity,match,OFAC-50349,JOINT STOCK COMPANY HOLDING COMPANY YAKUTUGOL,transliteration
+T0183,TCHONGCHONGANG SHIPPING COMPANI LIMITED,entity,match,OFAC-17067,CHONGCHONGANG SHIPPING COMPANY LIMITED,transliteration
+T0184,NEW SOUN INVESTMENTZ PVT LTD,entity,match,OFAC-44475,NEW SUN INVESTMENTS PVT LTD,transliteration
+T0185,LIMITED LYABILITY KOMPANY PERMNEFTEOTDACHA,entity,match,OFAC-51973,LIMITED LIABILITY COMPANY PERMNEFTEOTDACHA,transliteration
+T0186,LIMITED KOMPANI LASER SYSTEMS,entity,match,OFAC-45768,LIMITED COMPANY LASER SYSTEMS,transliteration
+T0187,INSTITUTE OF LASER PHISICS OF THE SIBERYAN BRANCH OF THE RUSSIAN ACADEMY OF SCIENCES,entity,match,OFAC-44081,INSTITUTE OF LASER PHYSICS OF THE SIBERIAN BRANCH OF THE RUSSIAN ACADEMY OF SCIENCES,transliteration
+T0188,INTERNEFFS 98 OOD,entity,match,OFAC-32113,INTERNEWS 98 OOD,transliteration
+T0189,"POSH 8 DINAMIK, INC.",entity,match,OFAC-26217,"POSH 8 DYNAMIC, INC.",transliteration
+T0190,"ROUGERIO ARRYAGA, MARIA VIRIDIANA",individual,match,OFAC-57347,"RUGERIO ARRIAGA, Maria Viridiana",transliteration
+T0191,"VANG, MINGJING",individual,match,OFAC-45410,"WANG, Mingjing",transliteration
+T0192,MIRAMONTE INVESTMENTZ LIMITED,entity,match,OFAC-41504,MIRAMONTE INVESTMENTS LIMITED,transliteration
+T0193,"ALMOHAMMED, RADHWAN IOOUSIF HAMEED",individual,match,OFAC-57424,"ALMOHAMMED, Radhwan Yousif Hameed",transliteration
+T0194,SYMFONY SHIPPING AND MARITIME MANAGEMENT INK,entity,match,OFAC-57779,SYMPHONY SHIPPING AND MARITIME MANAGEMENT INC,transliteration
+T0195,ANKA ENERJI OURETIM SANAYI VE TIKARET ANONIM SIRKETI,entity,match,OFAC-36050,ANKA ENERJI URETIM SANAYI VE TICARET ANONIM SIRKETI,transliteration
+T0196,ISLAMIC STATE OF IRAK AND ASH-SHAM IN LIBIA,entity,match,OFAC-19890,ISLAMIC STATE OF IRAQ AND ASH-SHAM IN LIBYA,transliteration
+T0197,OPG GLOBAL GENERAL TRADING KO. L.L.C,entity,match,OFAC-46356,OPG GLOBAL GENERAL TRADING CO. L.L.C,transliteration
+T0198,"EL-ASSAD, HAFEZ",individual,match,OFAC-29279,"AL-ASSAD, Hafez",transliteration
+T0199,LIMITED LIABILITY KOMPANY TORGOFFYY DOM KERAMAKS,entity,match,OFAC-52552,LIMITED LIABILITY COMPANY TORGOVYY DOM KERAMAKS,transliteration
+T0200,HONG KONG KISU ELEKTRONIC TECHNOLOGY CO LIMITED,entity,match,OFAC-50939,HONG KONG QISU ELECTRONIC TECHNOLOGY CO LIMITED,transliteration
+T0201,FEDERAL STATE ENTERPRISE PERM POVDER PLANT,entity,match,OFAC-46713,FEDERAL STATE ENTERPRISE PERM POWDER PLANT,transliteration
+T0202,"KATAEV, AYUB VAHAEVIKH",individual,match,OFAC-23248,"KATAEV, Ayub Vakhaevich",transliteration
+T0203,KIBERCOM LIMITED,entity,match,OFAC-45758,CYBERCOM LIMITED,transliteration
+T0204,LIMITED LIABILITI COMPANY ROUSSIAN DIGITAL SOLUTIONS,entity,match,OFAC-36367,LIMITED LIABILITY COMPANY RUSSIAN DIGITAL SOLUTIONS,transliteration
+T0205,"MEMON, IBRAHIM ABDOUL RAZAAK",individual,match,OFAC-13102,"MEMON, Ibrahim Abdul Razaaq",transliteration
+T0206,OFFISKOOP NV,entity,match,OFAC-26747,OFFISCOOP NV,transliteration
+T0207,JOINT STOCK COMPANI PRODUCTION ASSOCIATION NORTHERN MATCHINE-BUILDING ENTERPRISE,entity,match,OFAC-36056,JOINT STOCK COMPANY PRODUCTION ASSOCIATION NORTHERN MACHINE-BUILDING ENTERPRISE,transliteration
+T0208,"SHEYKH, MOHAMED NAEEM",individual,match,OFAC-17270,"SHEIKH, Muhammad Naeem",transliteration
+T0209,"EL AIASHI, RADI ABD EL SAMIE ABU EL YAZID",individual,match,OFAC-8094,"EL AYASHI, Radi Abd El Samie Abou El Yazid",transliteration
+T0210,LIMITED LIABILITI KOMPANY TMK BUSINESS SERVICES CENTER,entity,match,OFAC-47790,LIMITED LIABILITY COMPANY TMK BUSINESS SERVICES CENTER,transliteration
+T0211,GROUPO MBS - KAYUM KENTRE,entity,match,OFAC-11795,GRUPO MBS - KAYUM CENTRE,transliteration
+T0212,"USHKO, ALEXANDR SERGEYEVIKH",individual,match,OFAC-51326,"USHKO, Aleksandr Sergeyevich",transliteration
+T0213,"MERO ARKENTALES, ROBERTH ALFONSO",individual,match,OFAC-58364,"MERO ARCENTALES, Roberth Alfonso",transliteration
+T0214,"HISA, LOUFTAR",individual,match,OFAC-56264,"HYSA, Luftar",transliteration
+T0215,"JANG, TAOTAO",individual,match,OFAC-27988,"ZHANG, Taotao",transliteration
+T0216,"KLEMENTYEV, Mikhail",individual,match,OFAC-50962,"KLEMENTYEV, Mikhail Alekseyevich",missing_middle
+T0217,"TROFIMOV, Anton",individual,match,OFAC-43274,"TROFIMOV, Anton Sergeyevich",missing_middle
+T0218,"FLORES DE FREITAS, Franqui",individual,match,OFAC-56485,"FLORES DE FREITAS, Franqui Francisco",missing_middle
+T0219,"MORGAN HUERTA, Juan",individual,match,OFAC-37216,"MORGAN HUERTA, Juan Carlos",missing_middle
+T0220,"MOSKALENKO, Sergey",individual,match,OFAC-16268,"MOSKALENKO, Sergey Yevgeniyevich",missing_middle
+T0221,"GAVIDIA FLORES, Yosser",individual,match,OFAC-27004,"GAVIDIA FLORES, Yosser Daniel",missing_middle
+T0222,"MARROQUIN CHICA, Carlos",individual,match,OFAC-33959,"MARROQUIN CHICA, Carlos Amilcar",missing_middle
+T0223,"SALMAN, Isa",individual,match,OFAC-45083,"SALMAN, Isa Saleh Isa Mohamed",missing_middle
+T0224,"ZOLOTOV, Viktor",individual,match,OFAC-24326,"ZOLOTOV, Viktor Vasiliyevich",missing_middle
+T0225,"KHOROSHEV, Dmitry",individual,match,OFAC-48603,"KHOROSHEV, Dmitry Yuryevich",missing_middle
+T0226,"RANGI, Harish",individual,match,OFAC-58440,"RANGI, Harish Ramchandra",missing_middle
+T0227,"RUKAVISHNIKOVA, Irina",individual,match,OFAC-36854,"RUKAVISHNIKOVA, Irina Valeryevna",missing_middle
+T0228,"AL-BAZZAL, Rashid",individual,match,OFAC-53403,"AL-BAZZAL, Rashid Qasim",missing_middle
+T0229,"STRELYUKHIN, Alexander",individual,match,OFAC-37372,"STRELYUKHIN, Alexander Mikhailovich",missing_middle
+T0230,"AL-ZAHRANI, Faysal",individual,match,OFAC-19450,"AL-ZAHRANI, Faysal Ahmad 'Ali",missing_middle
+T0231,"KHINSHTEIN, Alexander",individual,match,OFAC-37385,"KHINSHTEIN, Alexander Evseyevich",missing_middle
+T0232,"TAVRIN, Ivan",individual,match,OFAC-45924,"TAVRIN, Ivan Vladimirovich",missing_middle
+T0233,"KISLYAK, Sergei",individual,match,OFAC-36820,"KISLYAK, Sergei Ivanovich",missing_middle
+T0234,"DOROKHOVA, Nina",individual,match,OFAC-35129,"DOROKHOVA, Nina Viktorovna",missing_middle
+T0235,"ISAMUDDIN, Nurjaman",individual,match,OFAC-7328,"ISAMUDDIN, Nurjaman Riduan",missing_middle
+T0236,gordievsky  stanislavevgenievich,individual,match,OFAC-21188,"GORDIEVSKY, Stanislav Evgenievich",spacing_punct
+T0237,mahan  travel  andtourism  sdn  bhd,entity,match,OFAC-24706,MAHAN TRAVEL AND TOURISM SDN BHD,spacing_punct
+T0238,karimimaziar,individual,match,OFAC-48283,"KARIMI, Maziar",spacing_punct
+T0239,klaskimyasal  urunler  ticaret  limited  sirketi,entity,match,OFAC-48301,KLAS KIMYASAL URUNLER TICARET LIMITED SIRKETI,spacing_punct
+T0240,vlatelogistik  llc,entity,match,OFAC-50200,VLATE LOGISTIK LLC,spacing_punct
+T0241,eurofootballood,entity,match,OFAC-32155,EUROFOOTBALL OOD,spacing_punct
+T0242,hassandaqqou  trading,entity,match,OFAC-41698,HASSAN DAQQOU TRADING,spacing_punct
+T0243,kusov  ivansergeyevich,individual,match,OFAC-49418,"KUSOV, Ivan Sergeyevich",spacing_punct
+T0244,tpzrondolooo,entity,match,OFAC-40930,TPZ-RONDOL OOO,spacing_punct
+T0245,aslanovdzheykhun  nasimi  ogly,individual,match,OFAC-23951,"ASLANOV, Dzheykhun Nasimi Ogly",spacing_punct
+T0246,mayegas  sade  cv,entity,match,OFAC-49822,"MAYEGAS, S.A. DE C.V.",spacing_punct
+T0247,intermodalmaldives,entity,match,OFAC-46689,INTERMODAL MALDIVES,spacing_punct
+T0248,ghadir  oxinelectricity  generation  development,entity,match,OFAC-25923,GHADIR OXIN ELECTRICITY GENERATION DEVELOPMENT,spacing_punct
+T0249,dotone  airlinescompany,entity,match,OFAC-58181,DOTONE AIRLINES COMPANY,spacing_punct
+T0250,romylines  incorporated,entity,match,OFAC-57674,ROMY LINES INCORPORATED,spacing_punct
+T0251,Robert Williams,individual,clean,,,clean_person
+T0252,Wei Kim,individual,clean,,,clean_person
+T0253,Greta Popov,individual,clean,,,clean_person
+T0254,Natalia Kuznetsov,individual,clean,,,clean_person
+T0255,Li Murphy,individual,clean,,,clean_person
+T0256,Dmitri Wang,individual,clean,,,clean_person
+T0257,Hans Taylor,individual,clean,,,clean_person
+T0258,Hans Chen,individual,clean,,,clean_person
+T0259,Giulia Taylor,individual,clean,,,clean_person
+T0260,Zainab Mensah,individual,clean,,,clean_person
+T0261,Sarah Mueller,individual,clean,,,clean_person
+T0262,Dmitri Yilmaz,individual,clean,,,clean_person
+T0263,Mehmet Novak,individual,clean,,,clean_person
+T0264,Deepa Andersson,individual,clean,,,clean_person
+T0265,Amara Popov,individual,clean,,,clean_person
+T0266,Mary Laurent,individual,clean,,,clean_person
+T0267,Greta Santos,individual,clean,,,clean_person
+T0268,Ana Hassan,individual,clean,,,clean_person
+T0269,Sarah Mensah,individual,clean,,,clean_person
+T0270,Pavel Park,individual,clean,,,clean_person
+T0271,Arjun Wilson,individual,clean,,,clean_person
+T0272,Mary Murphy,individual,clean,,,clean_person
+T0273,Sergey Reddy,individual,clean,,,clean_person
+T0274,Sofia Kowalski,individual,clean,,,clean_person
+T0275,Sarah Andersson,individual,clean,,,clean_person
+T0276,Anjali Park,individual,clean,,,clean_person
+T0277,Linda OBrien,individual,clean,,,clean_person
+T0278,Sergey Chen,individual,clean,,,clean_person
+T0279,Natalia Wilson,individual,clean,,,clean_person
+T0280,Tunde Taylor,individual,clean,,,clean_person
+T0281,Ingrid Rossi,individual,clean,,,clean_person
+T0282,Li Santos,individual,clean,,,clean_person
+T0283,Vikram Williams,individual,clean,,,clean_person
+T0284,Daniel Nakamura,individual,clean,,,clean_person
+T0285,Ana Suzuki,individual,clean,,,clean_person
+T0286,Mary Rahman,individual,clean,,,clean_person
+T0287,Hans Hassan,individual,clean,,,clean_person
+T0288,Li Hassan,individual,clean,,,clean_person
+T0289,Arjun Sharma,individual,clean,,,clean_person
+T0290,Ahmed Yilmaz,individual,clean,,,clean_person
+T0291,Ingrid Taylor,individual,clean,,,clean_person
+T0292,Sergey Nguyen,individual,clean,,,clean_person
+T0293,Tunde Brown,individual,clean,,,clean_person
+T0294,Deepa Wang,individual,clean,,,clean_person
+T0295,Natalia Sharma,individual,clean,,,clean_person
+T0296,Ayse Schmidt,individual,clean,,,clean_person
+T0297,Mateo Popov,individual,clean,,,clean_person
+T0298,Natalia Rossi,individual,clean,,,clean_person
+T0299,Hans Tanaka,individual,clean,,,clean_person
+T0300,Layla Cohen,individual,clean,,,clean_person
+T0301,Greta Cohen,individual,clean,,,clean_person
+T0302,Pierre Santos,individual,clean,,,clean_person
+T0303,Ingrid Park,individual,clean,,,clean_person
+T0304,Lucia Fernandez,individual,clean,,,clean_person
+T0305,Irina Nakamura,individual,clean,,,clean_person
+T0306,Chinedu Taylor,individual,clean,,,clean_person
+T0307,Sergey Suzuki,individual,clean,,,clean_person
+T0308,Vikram Okafor,individual,clean,,,clean_person
+T0309,Ayse Mensah,individual,clean,,,clean_person
+T0310,Anjali Mensah,individual,clean,,,clean_person
+T0311,Ingrid Adeyemi,individual,clean,,,clean_person
+T0312,Deepa Sharma,individual,clean,,,clean_person
+T0313,Arjun Kim,individual,clean,,,clean_person
+T0314,Olga Schmidt,individual,clean,,,clean_person
+T0315,Sergey Dubois,individual,clean,,,clean_person
+T0316,Ayse Park,individual,clean,,,clean_person
+T0317,Ngozi Adeyemi,individual,clean,,,clean_person
+T0318,Ana Andersson,individual,clean,,,clean_person
+T0319,Lucia Cohen,individual,clean,,,clean_person
+T0320,Luca Bianchi,individual,clean,,,clean_person
+T0321,Pierre Kowalski,individual,clean,,,clean_person
+T0322,Irina Zhang,individual,clean,,,clean_person
+T0323,Kwame Williams,individual,clean,,,clean_person
+T0324,Kwame Kim,individual,clean,,,clean_person
+T0325,Maria Dubois,individual,clean,,,clean_person
+T0326,Omar Fernandez,individual,clean,,,clean_person
+T0327,Chinedu Nguyen,individual,clean,,,clean_person
+T0328,Sergey Sharma,individual,clean,,,clean_person
+T0329,Priya Cohen,individual,clean,,,clean_person
+T0330,Ngozi Nielsen,individual,clean,,,clean_person
+T0331,Arjun Okafor,individual,clean,,,clean_person
+T0332,Wei Rodriguez,individual,clean,,,clean_person
+T0333,Emily Nguyen,individual,clean,,,clean_person
+T0334,Sarah Gupta,individual,clean,,,clean_person
+T0335,Vikram Brown,individual,clean,,,clean_person
+T0336,Mateo Demir,individual,clean,,,clean_person
+T0337,Anjali Wilson,individual,clean,,,clean_person
+T0338,Anjali Brown,individual,clean,,,clean_person
+T0339,Jose Hassan,individual,clean,,,clean_person
+T0340,Greta Kim,individual,clean,,,clean_person
+T0341,Siemens AG,entity,clean,,,clean_company
+T0342,Toyota Motor Corporation,entity,clean,,,clean_company
+T0343,Unilever PLC,entity,clean,,,clean_company
+T0344,Nestle S.A.,entity,clean,,,clean_company
+T0345,Microsoft Corporation,entity,clean,,,clean_company
+T0346,Walmart Inc,entity,clean,,,clean_company
+T0347,Tata Consultancy Services Ltd,entity,clean,,,clean_company
+T0348,Infosys Limited,entity,clean,,,clean_company
+T0349,"Samsung Electronics Co., Ltd.",entity,clean,,,clean_company
+T0350,Sony Group Corporation,entity,clean,,,clean_company
+T0351,Volkswagen AG,entity,clean,,,clean_company
+T0352,HSBC Holdings PLC,entity,clean,,,clean_company
+T0353,Barclays PLC,entity,clean,,,clean_company
+T0354,JPMorgan Chase & Co,entity,clean,,,clean_company
+T0355,Mastercard Incorporated,entity,clean,,,clean_company
+T0356,Visa Inc,entity,clean,,,clean_company
+T0357,American Express Company,entity,clean,,,clean_company
+T0358,PepsiCo Inc,entity,clean,,,clean_company
+T0359,Procter & Gamble Co,entity,clean,,,clean_company
+T0360,Johnson & Johnson,entity,clean,,,clean_company
+T0361,Pfizer Inc,entity,clean,,,clean_company
+T0362,Novartis AG,entity,clean,,,clean_company
+T0363,Oracle Corporation,entity,clean,,,clean_company
+T0364,SAP SE,entity,clean,,,clean_company
+T0365,Accenture PLC,entity,clean,,,clean_company
+T0366,Reliance Industries Limited,entity,clean,,,clean_company
+T0367,Wipro Limited,entity,clean,,,clean_company
+T0368,Airbus SE,entity,clean,,,clean_company
+T0369,The Boeing Company,entity,clean,,,clean_company
+T0370,FedEx Corporation,entity,clean,,,clean_company
+T0371,Clearwater Textiles Inc,entity,clean,,,clean_company
+T0372,Northfield Travel Inc,entity,clean,,,clean_company
+T0373,Pinnacle Media Corp,entity,clean,,,clean_company
+T0374,Kingsway Pharma Pvt Ltd,entity,clean,,,clean_company
+T0375,Lakeshore Analytics Ltd,entity,clean,,,clean_company
+T0376,Harbor Architects GmbH,entity,clean,,,clean_company
+T0377,Highland Trading Inc,entity,clean,,,clean_company
+T0378,Pinnacle Consulting Ltd,entity,clean,,,clean_company
+T0379,Maple Media Inc,entity,clean,,,clean_company
+T0380,Crestview Trading Ltd,entity,clean,,,clean_company
+T0381,Crestview Architects B.V.,entity,clean,,,clean_company
+T0382,Summit Hospitality Pvt Ltd,entity,clean,,,clean_company
+T0383,"Westbrook Travel Co., Ltd.",entity,clean,,,clean_company
+T0384,"Clearwater Software Co., Ltd.",entity,clean,,,clean_company
+T0385,Westbrook Energy GmbH,entity,clean,,,clean_company
+T0386,Northfield Hospitality Pvt Ltd,entity,clean,,,clean_company
+T0387,Riverside Pharma Inc,entity,clean,,,clean_company
+T0388,Suncrest Dairy S.A.,entity,clean,,,clean_company
+T0389,Stonegate Hospitality LLC,entity,clean,,,clean_company
+T0390,Maple Textiles Inc,entity,clean,,,clean_company
+T0391,Evergreen Media PLC,entity,clean,,,clean_company
+T0392,Brightwater Logistics Pvt Ltd,entity,clean,,,clean_company
+T0393,Maple Packaging Corp,entity,clean,,,clean_company
+T0394,Oakridge Hospitality Pvt Ltd,entity,clean,,,clean_company
+T0395,Riverside Architects Ltd,entity,clean,,,clean_company
+T0396,Oakridge Robotics GmbH,entity,clean,,,clean_company
+T0397,Blue Textiles Corp,entity,clean,,,clean_company
+T0398,Crestview Consulting S.A.,entity,clean,,,clean_company
+T0399,Stonegate Analytics LLC,entity,clean,,,clean_company
+T0400,Kingsway Analytics PLC,entity,clean,,,clean_company
+T0401,Enrique Enrique Adonev,individual,clean,,"ADONEV, Sergei Nikolaevich",same_surname_other_person
+T0402,Alberto Tariq Negash,individual,clean,,"NEGASH, Tewolde Habte",same_surname_other_person
+T0403,Reza Walid Khrenin,individual,clean,,"KHRENIN, Viktor Gennadievich",same_surname_other_person
+T0404,Nasser Hamid Mojica Mejia,individual,clean,,"MOJICA MEJIA, Jose Jorge",same_surname_other_person
+T0405,Alberto Ruslanovich Vasiliev,individual,clean,,"VASILIEV, Vladimir Abdualievich",same_surname_other_person
+T0406,Fyodorovich Javier Alagri,individual,clean,,"ALAGRI, Abdulmalek Abdullah Mohammed E",same_surname_other_person
+T0407,Enrique Fyodorovich Molchanova,individual,clean,,"MOLCHANOVA, Anna Stanislavovna",same_surname_other_person
+T0408,Walid Boris Pourfarzaneh,individual,clean,,"POURFARZANEH, Zahra",same_surname_other_person
+T0409,Ricardo Timur Akhmadov,individual,clean,,"AKHMADOV, Mohmad Isaevich",same_surname_other_person
+T0410,Leonidovich Boris Korinets,individual,clean,,"KORINETS, Andrey Stanislavovich",same_surname_other_person
+T0411,Anatolyevich Nikolaevich Guerrero Covarrubias,individual,clean,,"GUERRERO COVARRUBIAS, Alonso",same_surname_other_person
+T0412,Ruslanovich Timur Yepez Ortiz,individual,clean,,"YEPEZ ORTIZ, Jose Antonio",same_surname_other_person
+T0413,Samir Ruslanovich Santoso,individual,clean,,"SANTOSO, Wiji Joko",same_surname_other_person
+T0414,Mahmoud Viktor Vazquez Villavicencio,individual,clean,,"VAZQUEZ VILLAVICENCIO, Gabriela",same_surname_other_person
+T0415,Timur Ricardo Damghani,individual,clean,,"DAMGHANI, Hamid",same_surname_other_person
+T0416,Fyodorovich Javier Zahedi,individual,clean,,"ZAHEDI, Mohammed Reza",same_surname_other_person
+T0417,Samir Alberto Falahzadeh,individual,clean,,"FALAHZADEH, Mohammad Reza",same_surname_other_person
+T0418,Timur Ricardo Gaxiola Garcia,individual,clean,,"GAXIOLA GARCIA, Carlos Alberto",same_surname_other_person
+T0419,Nikolaevich Ricardo Bazara,individual,clean,,"BAZARA, Abdulkader Ali",same_surname_other_person
+T0420,Timur Nasser Rabi,individual,clean,,"RABI, Fazl",same_surname_other_person
+T0421,Samir Nikolaevich Skorokhodova,individual,clean,,"SKOROKHODOVA, Natalya Petrovna",same_surname_other_person
+T0422,Ricardo Fyodorovich Topilin,individual,clean,,"TOPILIN, Maxim Anatolievich",same_surname_other_person
+T0423,Karim Reza Brar,individual,clean,,"BRAR, Jugwinder Singh",same_surname_other_person
+T0424,Farid Rashid Gruban,individual,clean,,"GRUBAN, Momcilo",same_surname_other_person
+T0425,Pyotr Reza Said,individual,clean,,"SAID, Salim Ahmed",same_surname_other_person
+T0426,Samir Boris Al-Aruri,individual,clean,,"AL-ARURI, Salih",same_surname_other_person
+T0427,Nasser Leonidovich Belmokhtar,individual,clean,,"BELMOKHTAR, Mokhtar",same_surname_other_person
+T0428,Boris Ruslanovich Caro Quintero,individual,clean,,"CARO QUINTERO, Jose Gil",same_surname_other_person
+T0429,Boris Alberto Al-Faqih,individual,clean,,"AL-FAQIH, Saad Rashed Mohammad",same_surname_other_person
+T0430,Karim Nasser Stepanovic,individual,clean,,"STEPANOVIC, Novak",same_surname_other_person
+T0431,Tariq Gennady Kaskar,individual,clean,,"KASKAR, Shaikh Anis Ibrahim",same_surname_other_person
+T0432,Gennady Nasser Maldonado Bustos,individual,clean,,"MALDONADO BUSTOS, Rodolfo",same_surname_other_person
+T0433,Farid Ricardo Fathi Zadeh,individual,clean,,"FATHI ZADEH, Mohsen",same_surname_other_person
+T0434,Farid Farid Al-Behadili,individual,clean,,"AL-BEHADILI, Mustafa Hashim Lazim",same_surname_other_person
+T0435,Fyodorovich Fyodorovich Al-Kurd,individual,clean,,"AL-KURD, Ahmad Harb",same_surname_other_person
+T0436,Ruslanovich Tariq Safawi,individual,clean,,"SAFAWI, Ali Ahmad",same_surname_other_person
+T0437,Leonidovich Anatolyevich Polin,individual,clean,,"POLIN, Vladimir Anatolevich",same_surname_other_person
+T0438,Ruslanovich Farid Durango Restrepo,individual,clean,,"DURANGO RESTREPO, Jairo de Jesus",same_surname_other_person
+T0439,Tariq Reza Gusev,individual,clean,,"GUSEV, Denis Vladimirovich",same_surname_other_person
+T0440,Pyotr Pyotr Erdogan,individual,clean,,"ERDOGAN, Emrah",same_surname_other_person
+T0441,Ricardo Fyodorovich Bogacheva,individual,clean,,"BOGACHEVA, Anna Vladislavovna",same_surname_other_person
+T0442,Ruslanovich Nasser Khromov,individual,clean,,"KHROMOV, Vladimir Viktorovich",same_surname_other_person
+T0443,Farid Enrique Kalashnik,individual,clean,,"KALASHNIK, Sergey Viktorovich",same_surname_other_person
+T0444,Ricardo Leonidovich Mahalla,individual,clean,,"MAHALLA, Muhammad Mahmud",same_surname_other_person
+T0445,Rashid Javier Al-Harbi,individual,clean,,"AL-HARBI, Adel Radi Saqr Al-Wahabi",same_surname_other_person
+T0446,Reza Anatolyevich Aghamir Mohammad Ali,individual,clean,,"AGHAMIR MOHAMMAD ALI, Seyed Mohammad",same_surname_other_person
+T0447,Fyodorovich Nasser Tadic,individual,clean,,"TADIC, Miroslav",same_surname_other_person
+T0448,Pyotr Enrique Adonyev,individual,clean,,"ADONYEV, Filipp Sergeevich",same_surname_other_person
+T0449,Boris Anatolyevich Plotnitsky,individual,clean,,"PLOTNITSKY, Igor Venediktovich",same_surname_other_person
+T0450,Nikolaevich Ricardo Akbar,individual,clean,,"AKBAR, Mohamad",same_surname_other_person
+T0451,Fyodorovich Hamid Piri,individual,clean,,"PIRI, Morteza",same_surname_other_person
+T0452,Nikolaevich Enrique Fadlallah,individual,clean,,"FADLALLAH, Hassan Nizammeddine",same_surname_other_person
+T0453,Nikolaevich Farid Arredondo Pinzon,individual,clean,,"ARREDONDO PINZON, Griselda Margarita",same_surname_other_person
+T0454,Enrique Ruslanovich Cerna Juarez,individual,clean,,"CERNA JUAREZ, Reinaldo Gregorio Lenin",same_surname_other_person
+T0455,Nikolaevich Tariq Soussou,individual,clean,,"SOUSSOU, Habib",same_surname_other_person
+T0456,Karim Enrique Lobach,individual,clean,,"LOBACH, Tatyana Georgiyevna",same_surname_other_person
+T0457,Reza Samir Huthele,individual,clean,,"HUTHELE, Nasr Mohsen Ali",same_surname_other_person
+T0458,Samir Walid Bateni,individual,clean,,"BATENI, Naser",same_surname_other_person
+T0459,Fyodorovich Viktor Castillo Peinado,individual,clean,,"CASTILLO PEINADO, Araceli",same_surname_other_person
+T0460,Karim Tariq Ri,individual,clean,,"RI, Song Chol",same_surname_other_person
+T0461,Operadora Packaging Furniture Pvt Ltd,entity,clean,,"OPERADORA DE ESPECTACULOS, ALIMENTOS Y BEBIDAS J AND R S.A. DE C.V.",shared_word_other_company
+T0462,Institute Trading Travel B.V.,entity,clean,,INSTITUTE OF PETROLEUM CHEMISTRY SIBERIAN BRANCH OF THE RUSSIAN ACADEMY OF SCIENCES,shared_word_other_company
+T0463,Administrative Furniture Travel Corp,entity,clean,,STATE ADMINISTRATIVE COUNCIL,shared_word_other_company
+T0464,"Advanced Robotics Dairy Co., Ltd.",entity,clean,,ADVANCED INFORMATION AND COMMUNICATION TECHNOLOGY CENTER,shared_word_other_company
+T0465,Spetsialnoe Furniture Furniture Inc,entity,clean,,SPETSIALNOE KONSTRUKTORSKO TEKHNOLOGICHESKOE BYURO PLASTIK,shared_word_other_company
+T0466,"Petrochemical Dairy Consulting Co., Ltd.",entity,clean,,JEP PETROCHEMICAL TRADING L.L.C,shared_word_other_company
+T0467,Kiselevskoye Packaging Packaging Pvt Ltd,entity,clean,,JOINT STOCK COMPANY KISELEVSKOYE POGRUZOCHNO TRANSPORTNOYE UPRAVLENIYE,shared_word_other_company
+T0468,"Vaniya Insurance Trading Co., Ltd.",entity,clean,,VANIYA SHIP MANAGEMENT PRIVATE LIMITED,shared_word_other_company
+T0469,"Hakiman Furniture Travel Co., Ltd.",entity,clean,,HAKIMAN SHARGH RESEARCH COMPANY,shared_word_other_company
+T0470,Planet Dairy Packaging Pvt Ltd,entity,clean,,"PLANET 2 REACHING, INC.",shared_word_other_company
+T0471,Aktsionernoe Hospitality Foods Corp,entity,clean,,AKTSIONERNOE OBSHCHESTVO PETROVSKII ELEKTROMEKHANICHESKII ZAVOD MOLOT,shared_word_other_company
+T0472,Integral Foods Travel GmbH,entity,clean,,JOINT STOCK COMPANY INTEGRAL ZAPAD,shared_word_other_company
+T0473,Doostan Energy Dairy B.V.,entity,clean,,DOOSTAN INTERNATIONAL COMPANY,shared_word_other_company
+T0474,Machine Foods Pharma B.V.,entity,clean,,MACHINE PARDAZAN CO.,shared_word_other_company
+T0475,Import Pharma Media GmbH,entity,clean,,J AND C IMPORT,shared_word_other_company
+T0476,Tadbir Analytics Logistics GmbH,entity,clean,,TEYF TADBIR ARYA ENGINEERING COMPANY,shared_word_other_company
+T0477,Otkritie Textiles Media GmbH,entity,clean,,OOO OTKRITIE CAPITAL,shared_word_other_company
+T0478,"Salute Dairy Packaging Co., Ltd.",entity,clean,,JOINT STOCK COMPANY SALUTE,shared_word_other_company
+T0479,Spectrum Analytics Dairy Corp,entity,clean,,LIMITED LIABILITY COMPANY SPECTRUM,shared_word_other_company
+T0480,Jiangyin Robotics Analytics Pvt Ltd,entity,clean,,"JIANGYIN FOREVERSUN CHEMICAL LOGISTICS CO., LTD.",shared_word_other_company
+T0481,Educational Plastics Media Corp,entity,clean,,LIMITED LIABILITY COMPANY URAL EDUCATIONAL RESIDENCE,shared_word_other_company
+T0482,Orama Media Hospitality GmbH,entity,clean,,ORAMA PROPERTIES LTD,shared_word_other_company
+T0483,Innovation Hospitality Furniture Ltd,entity,clean,,JSC INNOVATION WEAPONS TECHNOLOGIES,shared_word_other_company
+T0484,Globe Packaging Software Ltd,entity,clean,,GLOBE INTERNATIONAL SPC,shared_word_other_company
+T0485,Forepost Travel Architects B.V.,entity,clean,,LIMITED LIABILITY COMPANY FOREPOST TRADING,shared_word_other_company
+T0486,Instruments Analytics Software GmbH,entity,clean,,LIMITED LIABILITY COMPANY ALFA INSTRUMENTS,shared_word_other_company
+T0487,Vostok Packaging Dairy B.V.,entity,clean,,LIMITED LIABILITY COMPANY VOSTOK ZOLOTO,shared_word_other_company
+T0488,Mushroom Media Travel PLC,entity,clean,,LIMITED LIABILITY COMPANY MUSHROOM RAINBOW,shared_word_other_company
+T0489,Nedvizhimost Media Media Corp,entity,clean,,GKR NEDVIZHIMOST OOO,shared_word_other_company
+T0490,Akhmat Robotics Consulting Inc,entity,clean,,AKHMAT MMA,shared_word_other_company
+T0491,"Barash Media Consulting Co., Ltd.",entity,clean,,BARASH AVIATION AND CARGO COMPANY LIMITED,shared_word_other_company
+T0492,Jamia Plastics Trading LLC,entity,clean,,JAMIA TALEEM-UL-QURAN-WAL-HADITH MADRASSA,shared_word_other_company
+T0493,Enterprise Logistics Furniture Inc,entity,clean,,ASAN SHIPPING ENTERPRISE LIMITED,shared_word_other_company
+T0494,Research Foods Software Ltd,entity,clean,,JOINT STOCK COMPANY RESEARCH AND DEVELOPMENT ENTERPRISE RADIOSVYAZ,shared_word_other_company
+T0495,Eastern Plastics Insurance PLC,entity,clean,,FAR EASTERN BANK,shared_word_other_company
+T0496,Aviation Engineering Engineering Corp,entity,clean,,BLUE SKY AVIATION CO FZE,shared_word_other_company
+T0497,"Keramaks Logistics Logistics Co., Ltd.",entity,clean,,LIMITED LIABILITY COMPANY KERAMAKS METALLURGICHESKIYE MATERIALY,shared_word_other_company
+T0498,"Combustibles Logistics Logistics Co., Ltd.",entity,clean,,"COMBUSTIBLES EVOLUTIVOS Y ALTERNATIVOS DOS OCEANOS, S.A. DE C.V.",shared_word_other_company
+T0499,Direktsiya Travel Analytics Ltd,entity,clean,,DIREKTSIYA MORSKOI PORT INDIGA LIMITED LIABILITY COMPANY,shared_word_other_company
+T0500,Baogang Furniture Consulting LLC,entity,clean,,"BAOGANG DONGYING DONGGANG LOGISTICS AND WAREHOUSING CO., LTD.",shared_word_other_company
